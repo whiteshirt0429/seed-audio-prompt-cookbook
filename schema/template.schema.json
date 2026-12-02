@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SeedAudioPromptTemplate",
+  "type": "object",
+  "required": ["id", "title_zh", "title_en", "mode", "duration_hint", "pillars_focus", "prompt_zh", "prompt_en"],
+  "properties": {
+    "id": { "type": "string" },
+    "title_zh": { "type": "string" },
+    "title_en": { "type": "string" },
+    "mode": { "enum": ["T2A", "TA2A", "TV2A", "TAV2A", "STEM"] },
+    "duration_hint": { "type": "string" },
+    "pillars_focus": {
+      "type": "object",
+      "required": ["voice", "music", "sfx", "ambience"],
+      "properties": {
+        "voice": { "type": "string" },
+        "music": { "type": "string" },
+        "sfx": { "type": "string" },
+        "ambience": { "type": "string" }
+      }
+    },
+    "prompt_zh": { "type": "string" },
+    "prompt_en": { "type": "string" }
+  }
+}

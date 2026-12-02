@@ -1,0 +1,112 @@
+id: foley_sfx
+title_zh: 动作拟音、物理材质与时间连接词
+title_en: Foley Materials, Action SFX & Relational Connectors
+placement: 穿插在对白前后或指定 [起点s:终点s] 区间内。核心结构：「关系连接词 + 声源材质与动作 + 起音质地 + 远近/余响」。
+writing_tip: 避免孤立罗列多句“传来一声……”，用时间连接词（如“说话期间伴随着”“句尾紧接着”“同时”）把衣物摩擦、脚步材质、器物碰撞锚定在对白起止点上，声音层次会自然连贯许多。
+groups:
+  - name_zh: 事件时序与重叠连接词
+    name_en: Temporal & Overlap Connectors
+    tier: core
+    keywords:
+      - { zh: 说话期间伴随着…… / 对话中夹杂着……, en: accompanied by ... while speaking, usage: 让微动作自然垫在台词下方不突兀 }
+      - { zh: 句首伴随着一声…… / 句首出现……, en: right at the start of the line, usage: 开口瞬间同步动作（如拍桌、起身） }
+      - { zh: 在话音落下的瞬间响起……, en: right as the final word lands, usage: 关键台词收尾重音卡点 }
+      - { zh: 句中停顿间隙里传来……, en: during the brief pause mid-sentence, usage: 留白处塞入环境反应或他人轻笑 }
+      - { zh: 句尾紧接着出现…… / 话音刚落响起……, en: immediately as the line ends, usage: 台词收尾接挂断电话、关门或重击 }
+      - { zh: 随后 / 接着 / 紧跟着, en: shortly after / followed closely by, usage: 严格先后串行动作 }
+      - { zh: 同时 / 几乎同一时刻, en: simultaneously / at that exact moment, usage: 双事件并发叠音 }
+      - { zh: 先是……，然后……，最后……, en: "first ..., then ..., finally ...", usage: 三步复合动作链（如开罐→落冰→倾倒） }
+      - { zh: 持续了约两秒后戛然而止, en: continues briefly then cuts off abruptly, usage: 精准约束持续型声源时长 }
+      - { zh: 接触时给钝实声响，离开时立即收住, en: "crisp sound on contact, stopping cleanly on release", usage: 微距产品特写防拖尾技巧 }
+      - { zh: 瞬间归于纯静留白，不加多余声响, en: drops into pure silence with no extra Foley, usage: 悬疑窒息感留白 }
+      - { zh: 由弱渐强逼近 / 余响在空间中缓缓散去, en: swelling closer / decaying slowly into the room, usage: 动态包络与尾韵控制 }
+  - name_zh: 脚步声矩阵（鞋底材质 × 地面材质）
+    name_en: Footstep Matrix (Footwear x Surface)
+    tier: core
+    keywords:
+      - { zh: 清脆响亮的皮鞋踩踏大理石/瓷砖地面声, en: crisp leather dress shoes on marble / tile floor, usage: 办公大厅、政商人物出场 }
+      - { zh: 节奏分明的高跟鞋踩踏硬质地面咔哒声, en: sharp high-heel clicks on hard floor, usage: 职场人物出场、长廊逼近 }
+      - { zh: 沉重缓慢的木地板脚步声与地板轻微吱呀声, en: heavy slow footsteps creaking wooden floorboards, usage: 老宅潜行、深夜悬疑 }
+      - { zh: 急促杂乱的水泥地奔跑脚步声, en: frantic running footsteps on concrete pavement, usage: 街头追逐、紧急逃生 }
+      - { zh: 运动鞋小跑摩擦塑胶/地面声, en: sneakers jogging with slight sole squeak, usage: 校园运动、现代青年角色 }
+      - { zh: 踩踏干燥碎石与枯枝落叶的咔嚓沙沙声, en: boots crunching gravel and dry fallen leaves, usage: 山林追踪、荒野夜行 }
+      - { zh: 踩过浅水洼飞溅的啪嗒水花声, en: footsteps splashing through shallow puddles, usage: 雨夜后巷奔逃 }
+      - { zh: 陷入厚重积雪的咯吱挤压脚步声, en: boots crunching deep fresh snow, usage: 雪地行军、冬日外景 }
+      - { zh: 踩上铁质逃生梯/金属网格板的叮当空响, en: boots clattering on metal fire-escape grating, usage: 工业厂房、攀爬天台 }
+      - { zh: 赤脚/拖鞋走过室内地板的轻柔啪嗒声, en: bare feet / slippers shuffling across indoor floor, usage: 居家起床、松弛日常 }
+      - { zh: 沉重军靴整齐划一的行进踏步声, en: heavy military boots marching in unison, usage: 卫队集结、压迫感出场 }
+      - { zh: 轻缓试探的垫脚摩擦蹭地声, en: hesitant tiptoeing shuffle, usage: 偷听、怕惊醒他人 }
+  - name_zh: 织物、肢体与日常微动作
+    name_en: Fabric, Body & Subtle Movement Foley
+    tier: core
+    keywords:
+      - { zh: 轻微的衣物布料摩擦声, en: subtle clothing fabric rustle, usage: 近景转身、抬手微动作，消除干声生硬感 }
+      - { zh: 厚重风衣/披风随转身猎猎摆动声, en: heavy trench coat / cape swooshing on turn, usage: 武侠转身、特工出场 }
+      - { zh: 皮夹克/皮质沙发坐下时的挤压摩擦声, en: leather jacket / sofa creaking under weight, usage: 审讯落座、商务会谈 }
+      - { zh: 办公转椅转动与向后滑开的滚轮声, en: swivel chair creak and caster roll, usage: 现代办公室与控制室 }
+      - { zh: 拥抱时衣料贴合的轻柔闷响与拍背声, en: warm fabric thud and gentle pats during a hug, usage: 重逢和解情感戏 }
+      - { zh: 手掌重重拍击木桌的震响, en: open palm slamming hard onto a wooden desk, usage: 审讯发怒、拍案而起 }
+      - { zh: 手指骨节在桌面有节奏的轻敲声, en: knuckles tapping rhythmically on tabletop, usage: 思考盘算、倒计时施压 }
+      - { zh: 响亮清脆的一记耳光巴掌声, en: sharp crisp slap across the face, usage: 短剧冲突高潮高频音效 }
+      - { zh: 鼓掌声（零星慢速拍手 / 全场热烈掌声）, en: slow ironic clap / enthusiastic crowd applause, usage: 反派冷嘲或庆典现场 }
+      - { zh: 拳头攥紧时皮手套嘎吱摩擦与指节咔吧声, en: leather glove squeeze and knuckle crack, usage: 隐忍怒火、开打前兆 }
+  - name_zh: 门窗、锁具与室内陈设交互
+    name_en: Doors, Locks & Room Fixtures
+    tier: core
+    keywords:
+      - { zh: 金属门锁咔哒转动解锁声, en: crisp metallic door latch unlocking click, usage: 潜入房间、开门悬念 }
+      - { zh: 老旧木门缓慢推开的悠长合页吱呀声, en: old wooden door creaking open slowly, usage: 恐怖老宅、尘封密室 }
+      - { zh: 房门被猛力甩上摔合的沉重闷响, en: heavy door slamming shut with room resonance, usage: 争吵摔门离去 }
+      - { zh: 指关节急促敲击木门的三下咚咚声, en: three urgent knuckle knocks on wooden door, usage: 门外访客、催促开门 }
+      - { zh: 钥匙串细碎清脆的金属晃动碰撞声, en: jingling metal key ring, usage: 掏钥匙、门卫巡逻 }
+      - { zh: 老旧木窗框向上用力推开的摩擦撞击声, en: heavy wooden sash window sliding open, usage: 透气远眺、翻窗逃生 }
+      - { zh: 金属卷帘门哗啦拉下并重重落锁声, en: rolling metal shutter clattering down and locking, usage: 店铺打烊、封锁现场 }
+      - { zh: 沉重气密舱门液压泄气与向两侧滑开声, en: pneumatic hiss and heavy sci-fi bulkhead sliding open, usage: 太空舱、地下实验室 }
+      - { zh: 窗帘刷地一声猛然拉开声, en: curtain rings zipping open briskly, usage: 清晨唤醒、揭开真相 }
+      - { zh: 墙壁电源开关清脆啪嗒声 / 重型电闸拉下轰鸣, en: crisp light-switch click / heavy breaker lever clunk, usage: 开灯瞬间或断电黑场 }
+  - name_zh: 饮品餐具、纸张书籍与生活器物
+    name_en: Drinkware, Paper & Props
+    tier: core
+    keywords:
+      - { zh: 冰镇易拉罐拉环啪一声清脆开启与嘶嘶气泡声, en: chilled aluminum can tab pop and carbonation hiss, usage: 饮料啤酒商业广告开场 }
+      - { zh: 冰块落入玻璃杯壁的清脆叮当碰撞声, en: ice cubes clinking brightly into a glass, usage: 冷萃咖啡、威士忌特写 }
+      - { zh: 液体倾倒进杯中的咕嘟流淌声, en: liquid pouring with a rich glug into cup, usage: 倒茶、倒酒、倒咖啡 }
+      - { zh: 陶瓷咖啡杯轻放木托盘的咔哒声与金属勺搅拌声, en: ceramic cup set on saucer and spoon stirring, usage: 咖啡馆谈判细节 }
+      - { zh: 玻璃酒杯清脆碰杯叮声 / 酒杯摔碎四溅声, en: crystal wineglasses clinking / shattering on floor, usage: 庆功宴或翻脸决裂 }
+      - { zh: 吃东西清脆咀嚼咔嚓声 / 喝水吞咽声, en: crisp biting crunch / sipping and swallowing, usage: 吃播ASMR、餐桌生活感 }
+      - { zh: 纸张快速翻动声 / 厚卷宗摔在桌上的啪声, en: crisp page turning / thick dossier dropped on desk, usage: 办公审阅、甩出合同 }
+      - { zh: 钢笔尖在纸面快速书写的沙沙摩擦声, en: fountain pen nib scratching briskly across paper, usage: 签署协议、写信独白 }
+      - { zh: 纸张被狠狠揉成一团或撕裂的刺耳声, en: paper crumpling tightly / tearing in half, usage: 撕毁合同、愤怒重写 }
+      - { zh: 打火机砂轮清脆擦火声与微弱火苗燃起声, en: metal lighter flint spark and small flame ignition, usage: 黑暗点烟、悬疑照明 }
+      - { zh: 老式怀表/机械钟表清脆规律的滴答声, en: crisp mechanical pocket-watch ticking, usage: 催眠、倒计时紧迫感 }
+      - { zh: 硬币/金属戒指滚落桌面并旋转停住的细碎清脆声, en: metal coin / ring spinning and settling on table, usage: 微距悬念定格镜头 }
+  - name_zh: 数码电子、机械装置与交通载具
+    name_en: Electronics, Machinery & Vehicles
+    tier: common
+    keywords:
+      - { zh: 机械键盘密集清脆敲击声与鼠标点击声, en: rapid mechanical keyboard typing and mouse clicks, usage: 程序员、黑客攻防 }
+      - { zh: 手机屏幕震动嗡嗡声 / 老式座机急促振铃声, en: phone vibrating on wood / urgent landline ring, usage: 深夜来电、突发通知 }
+      - { zh: 电话挂断后的忙音嘟嘟声, en: disconnected phone call busy-tone beeps, usage: 被对方挂断电话的留白 }
+      - { zh: 相机快门清脆咔嚓连拍声与闪光灯充能声, en: DSLR shutter bursts and flash capacitor whine, usage: 取证拍照、红毯发布会 }
+      - { zh: 全息界面展开与手指滑动的清脆科技电子音, en: holographic UI desplegar chime and swipe whooshes, usage: 科幻交互、产品动效 }
+      - { zh: 红色警告弹窗刺耳低沉的电子报错警报音, en: harsh low electronic error / warning klaxon, usage: 系统拒绝、危机警报 }
+      - { zh: 汽车引擎点火轰鸣、急加速与刺耳急刹轮胎摩擦声, en: "engine ignition roar, revving and tire screech", usage: 追车戏、车祸瞬间 }
+      - { zh: 厚重汽车车门沉闷合拢声与遥控落锁滴声, en: solid car door thud and remote lock chirp, usage: 上下车转场 }
+      - { zh: 绿皮火车/地铁进站铁轨摩擦声与汽笛长鸣, en: train wheels screeching on rails and horn blast, usage: 年代离别、都市通勤 }
+      - { zh: 直升机螺旋桨由远及近的低频拍击声, en: helicopter rotor blades chopping closer, usage: 救援抵达、大场面压迫 }
+  - name_zh: 冷热兵器、武打动作与影视转场特效音
+    name_en: Combat Weapons & Cinematic Transition SFX
+    tier: specialized
+    keywords:
+      - { zh: 利剑/长刀出鞘清脆悠长的金属龙吟声, en: sharp metallic sword unsheathing ring, usage: 武侠古装亮兵器卡点 }
+      - { zh: 密集凌厉的刀剑金属交击碰撞与火花破空声, en: rapid metallic blade clashes and air slashes, usage: 冷兵器打斗核心音效 }
+      - { zh: 盔甲甲叶随步伐沉重晃动的金属铿锵声, en: heavy armor plates clanking with movement, usage: 古代将领、奇幻骑士行进 }
+      - { zh: 弓弦绷紧嘎吱声与箭矢离弦尖锐破风声, en: bowstring creak under tension and arrow whoosh, usage: 古装射箭伏击 }
+      - { zh: 霰弹枪/手枪清脆金属拉栓上膛咔嚓声, en: crisp metallic firearm cocking / slide rack, usage: 持枪对峙威慑瞬间 }
+      - { zh: 震耳枪响与弹壳清脆坠地叮当声, en: sharp gunshot crack followed by brass casing bounce, usage: 刑侦动作戏 }
+      - { zh: 沉闷厚重的拳脚肉体搏击钝响, en: heavy visceral punch and body impact thuds, usage: 近身格斗 }
+      - { zh: 远处沉闷爆炸轰鸣与碎石瓦砾散落声, en: distant muffled explosion boom and falling debris, usage: 战争灾难背景 }
+      - { zh: 短促尖锐的“咻”式转场破空特效音, en: sharp fast whoosh transition SFX, usage: 短剧/漫剧镜头快切 }
+      - { zh: 反向吸气爬升音（Riser）接沉重低频重击（Boom）, en: rising tension swell into a deep sub-bass impact hit, usage: 预告片悬念揭晓卡点 }
+      - { zh: 急促沉重的心跳低频脉冲声, en: accelerating low-frequency heartbeat thump, usage: 极度紧张主观听感 }
+      - { zh: 清脆搞怪的综艺卡通弹出音 / 泡泡戳破音 / “叮”声, en: playful cartoon pop / bubble burst / bright ding SFX, usage: 喜剧吐槽、科普重点提示 }

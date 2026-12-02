@@ -1,0 +1,29 @@
+id: stem_directives
+title_zh: 多音轨分离与后期重混专用词条
+title_en: Stem Separation & Post-Production Directives
+placement: 用于音频分离（stem-separation）接口或全能配音附加分轨指令，单次最多支持拆出 6 条严格等长独立音轨。
+writing_tip: 音频分离接口根据正向听觉特征（音域、性别、乐器声部、瞬态动作或持续环境底声）定位目标声音及组合轨，不支持按画面人物衣着外貌描述拆轨。
+groups:
+  - name_zh: 人声与角色细粒度分离指令
+    name_en: Speaker & Vocal Stem Directives
+    tier: core
+    keywords:
+      - { zh: 全部人物对白干声轨（保留呼吸、轻笑与叹气，去除配乐与环境音）, en: clean dialogue stem (all spoken voices and breaths only), usage: 通用对白干声提纯 }
+      - { zh: 男主角独立人声轨：声线低沉的成年男性全部说话与喘息声, en: Male Lead stem — deep-voiced adult male speech and breaths, usage: 多角色按性别/音区分拆 }
+      - { zh: 女主角独立人声轨：声线清亮的年轻女性全部说话与哭笑声, en: Female Lead stem — clear-voiced young female speech and laughs, usage: 单独重录或替换单人台词 }
+      - { zh: 隐藏背景人声轨：远处微弱的气声低语或童声合唱声部, en: Background vocal / choir stem — whispers or backing vocals, usage: 悬疑声景精细剥离 }
+      - { zh: 歌曲主唱与和声演唱声部合并为一轨, en: Lead and backing singing vocals combined into one stem, usage: 音乐类人声伴奏分离 }
+  - name_zh: 音效、环境与分乐器声部提取指令
+    name_en: SFX, Ambience & Instrument Stem Directives
+    tier: core
+    keywords:
+      - { zh: 瞬态动作音效轨：脚步声、衣物摩擦、开关门与器物碰撞声, en: "Transient Foley SFX stem — footsteps, cloth, doors and impacts", usage: 与持续雨声/风声拆开独立调音 }
+      - { zh: 持续环境底声轨：窗外暴雨闷雷、风声、鸟鸣与空气底噪, en: "Continuous Ambience stem — rain, wind, birds and room tone", usage: 单独压低环境底噪电平 }
+      - { zh: 人声加动作音效组合轨（M&E 反向或无配乐成片轨）, en: Combined Dialogue + SFX stem without background music, usage: 一键抽掉不满意的 BGM 换新曲 }
+      - { zh: 背景音乐加环境音效组合轨（国际版 M&E 伴奏母带）, en: Music & Effects (M&E) stem without spoken dialogue, usage: 出海多语种人工配音伴奏底轨 }
+      - { zh: 独立背景音乐轨：全片所有器乐配乐声部, en: Background Music stem (all instrumental score), usage: 单独压低或保留原片配乐 }
+      - { zh: 架子鼓与打击乐轨：底鼓、军鼓、通鼓、踩镲与镲片声部, en: "Drums & Percussion stem — kick, snare, toms and cymbals", usage: 歌曲六轨乐器级拆分 }
+      - { zh: 贝斯低音声部轨：全曲电贝斯/合成器低音线条, en: Bass stem — electric or synth bassline throughout, usage: 歌曲低频声部独立提取 }
+      - { zh: 吉他声部轨：木吉他扫弦指弹与电吉他伴奏旋律合并为一轨, en: Guitar stem — acoustic and electric guitars combined, usage: 歌曲弦鸣声部拆分 }
+      - { zh: 钢琴与键盘声部轨：全曲钢琴分解和弦与间奏旋律, en: Piano & Keys stem — chords and melodic phrases, usage: 歌曲键盘声部拆分 }
+      - { zh: 其余伴奏乐器兜底轨：除上述已点名声部外的其他器乐声, en: Other Instruments residual stem, usage: 六轨拆歌防止残余乐器串入人声 }

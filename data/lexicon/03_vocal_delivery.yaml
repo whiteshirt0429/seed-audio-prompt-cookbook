@@ -1,0 +1,118 @@
+id: vocal_delivery
+title_zh: 当句演绎、情绪光谱与副语言
+title_en: Line-by-Line Emotion, Pacing & Paralinguistics
+placement: 放在角色括号外、冒号与双引号之前：角色名（稳定属性）+ 当句状态/语气/语速/呼吸气口 + 引出动词 + ：“台词”。
+writing_tip: 把“愤怒、哭腔、语速加快”等单句状态写在括号外，能让角色在同一场戏里自然切换情绪；搭配“先轻叹一口气”“句中停顿半秒”“二人声音略有重叠”可显著增强对手戏真实感。
+groups:
+  - name_zh: 发声与引出动词（切换发声机制）
+    name_en: Speech & Singing Verbs
+    tier: core
+    keywords:
+      - { zh: 说道 / 回应道 / 继续说道, en: says / replies / continues, usage: 自然对话基础引出词 }
+      - { zh: 解释道 / 补充道, en: explains / adds calmly, usage: 说明原委、交代规则 }
+      - { zh: 问道 / 追问道 / 反问道, en: asks / presses / retorts, usage: 自动带起疑问语调与句尾上扬 }
+      - { zh: 质问道 / 逼问道, en: demands / confronts sharply, usage: 审讯、抓包、激烈争执 }
+      - { zh: 平稳地讲述道 / 缓缓叙述道, en: narrates steadily / recounts slowly, usage: 纪录片、有声书与回忆旁白 }
+      - { zh: 轻声说道 / 低声自语道, en: speaks softly / mutters to oneself, usage: 深夜独处、暗自盘算 }
+      - { zh: 压低声音耳语道 / 贴耳气声说道, en: whispers close to mic, usage: 潜行密谋、ASMR贴耳秘密 }
+      - { zh: 大声喊道 / 高声呼喊道, en: calls out / shouts loudly, usage: 远距离叫人、紧急预警 }
+      - { zh: 咆哮道 / 歇斯底里地哭喊道, en: roars / screams hysterically, usage: 崩溃高潮、绝望控诉 }
+      - { zh: 附和道 / 抢话接道, en: chimes in / jumps in quickly, usage: 熟人播客对谈、多人抢白 }
+      - { zh: 小声嘟囔道 / 抱怨道, en: grumbles / mutters under breath, usage: 委屈不满、喜剧小声吐槽 }
+      - { zh: 哀求道 / 恳求道, en: pleads / begs softly, usage: 求饶、挽留对手戏 }
+      - { zh: 冷笑着嘲讽道 / 调侃道, en: sneers / teases playfully, usage: 反派压迫或好友互损 }
+      - { zh: 命令道 / 厉声喝道, en: commands / barks an order, usage: 战场指挥、持枪威慑 }
+      - { zh: 播报道 / 宣读道, en: announces / reads aloud formally, usage: 新闻、系统通知、法庭宣判 }
+      - { zh: 唱道, en: sings on the beat, usage: 触发旋律演唱模式（广告 Jingle / 歌曲唱段） }
+      - { zh: 轻声哼唱道 / 吟唱道, en: hums / chants melodically, usage: 摇篮曲、神秘祭祀、片尾吟唱 }
+      - { zh: 内心独白道, en: speaks in inner monologue, usage: 触发贴耳混响独白听感 }
+  - name_zh: 细粒度当句情绪光谱
+    name_en: Emotion & Attitude Spectrum
+    tier: core
+    keywords:
+      - { zh: 语气平静 / 平和克制, en: calm and composed, usage: 日常叙述、暴风雨前的克制 }
+      - { zh: 语气严肃 / 凝重沉稳, en: serious and grave, usage: 危机通报、正式谈判 }
+      - { zh: 语气关切 / 担忧焦急, en: concerned and anxious, usage: 亲友询问伤势、紧急提醒 }
+      - { zh: 语气温柔 / 轻柔宠溺, en: gentle and affectionate, usage: 伴侣夜谈、哄劝孩童 }
+      - { zh: 语气坚定 / 斩钉截铁, en: firm and resolute, usage: 誓言、拒绝妥协 }
+      - { zh: 语气无奈 / 苦涩认命, en: resigned and wry, usage: 职场叹息、妥协退让 }
+      - { zh: 疲惫不堪 / 虚弱无力, en: exhausted and weak, usage: 重伤、熬夜加班、长途跋涉后 }
+      - { zh: 麻木冰冷 / 公事公办, en: numb detached bureaucratic tone, usage: 科幻系统、冷漠柜员 }
+      - { zh: 愤怒压抑 / 咬牙切齿, en: simmering suppressed rage, usage: 低音量高张力狠话 }
+      - { zh: 暴怒失控 / 怒不可遏, en: furious explosive anger, usage: 拍桌翻脸、正面冲突 }
+      - { zh: 紧张紧绷 / 惊慌失措, en: tense and panicked, usage: 被追捕、拆弹倒计时 }
+      - { zh: 极度恐惧 / 声音发颤, en: terrified and trembling, usage: 惊悚险境、绝境求生 }
+      - { zh: 委屈哽咽 / 强忍泪意, en: wronged and holding back tears, usage: 受冤屈、离别强撑 }
+      - { zh: 悲怆心碎 / 泣不成声, en: heartbroken and sobbing, usage: 悲剧高潮、痛失亲友 }
+      - { zh: 愧疚自责 / 低声忏悔, en: remorseful and apologetic, usage: 认错道歉对手戏 }
+      - { zh: 惊讶错愕 / 难以置信, en: shocked and incredulous, usage: 听到天价数字或惊天反转 }
+      - { zh: 疑惑不解 / 充满好奇, en: puzzled and curious, usage: 悬疑发现线索、儿童发问 }
+      - { zh: 警惕试探 / 半信半疑, en: wary and probing, usage: 谍战接头、卧底试探 }
+      - { zh: 嘲讽轻蔑 / 阴阳怪气, en: sarcastic and dismissive, usage: 反派羞辱、爽剧打脸 }
+      - { zh: 戏谑调侃 / 似笑非笑, en: playful teasing, usage: 暗恋拉扯、老友重逢 }
+      - { zh: 傲慢自得 / 胜券在握, en: smug and condescending, usage: 幕后Boss摊牌时刻 }
+      - { zh: 讨好赔笑 / 小心翼翼, en: ingratiating and cautious, usage: 小人物求情、汇报坏消息 }
+      - { zh: 心虚闪躲 / 支支吾吾, en: guilty and evasive, usage: 撒谎被戳穿、结巴掩饰 }
+      - { zh: 兴奋雀跃 / 喜出望外, en: thrilled and jubilant, usage: 中奖、重逢、好消息公布 }
+      - { zh: 爽朗愉悦 / 带着明快笑意, en: cheerful with a warm smile, usage: 广告口播、聚会寒暄 }
+      - { zh: 撒娇嗔怪 / 软磨硬泡, en: coquettish and playfully complaining, usage: 恋爱日常、家庭喜剧 }
+      - { zh: 嫌弃吐槽 / 冷面幽默, en: exasperated deadpan snark, usage: 搞笑漫剧、损友播客 }
+      - { zh: 循循善诱 / 煽动蛊惑, en: persuasive and mesmerizing, usage: 演讲家、反乌托邦领袖 }
+      - { zh: 庄重肃穆 / 充满敬畏, en: solemn and reverent, usage: 史诗祭祀、历史纪念旁白 }
+      - { zh: 怅然怀念 / 追忆往事, en: nostalgic and wistful, usage: 老年回忆录、青春散场旁白 }
+      - { zh: 如释重负 / 长舒一口气, en: deeply relieved, usage: 危机解除、平安落地 }
+      - { zh: 尴尬局促 / 欲言又止, en: awkward and hesitant, usage: 表白被拒、社死现场 }
+      - { zh: 焦急催促 / 火急火燎, en: urgent and rushing, usage: 赶火车、救援抢险 }
+      - { zh: 冷酷决绝 / 毫无波澜, en: icy and unforgiving, usage: 决裂分手、下达指令 }
+      - { zh: 恍然大悟, en: sudden realization, usage: 侦探破案解谜瞬间 }
+      - { zh: 慵懒迷糊 / 刚睡醒口吻, en: groggy half-awake tone, usage: 凌晨接电话、清晨赖床戏 }
+  - name_zh: 语速、停顿与句内重音控制
+    name_en: Pacing, Stress & Micro-Timing
+    tier: common
+    keywords:
+      - { zh: 语速较快 / 语速急促, en: fast-talking / brisk pace, usage: 紧急汇报、快节奏口播 }
+      - { zh: 语速适中平稳, en: steady conversational pace, usage: 默认最稳妥的叙事语速 }
+      - { zh: 语速缓慢 / 不紧不慢, en: unhurried slow pace, usage: 悬念铺垫、长篇有声书 }
+      - { zh: 越说越快 / 情绪层层递进, en: accelerating pace with rising intensity, usage: 争吵升级、倒计时恐慌 }
+      - { zh: 越说越慢，声音渐弱, en: slowing down and trailing into a murmur, usage: 力气耗尽、心虚底气不足 }
+      - { zh: 一字一顿，重音清晰鲜明, en: deliberate word-by-word emphasis, usage: 严肃宣誓、关键台词强调 }
+      - { zh: 句首加重，尾音下沉收弱, en: "strong attack, trailing off at the end", usage: 消除句末机械感 }
+      - { zh: 句尾语调上扬保持悬念, en: rising inflection at the end, usage: 反问、设问与未完待续 }
+      - { zh: 句末尾音略微拖长, en: slightly drawing out the final syllable, usage: 撒娇、犹豫或意味深长 }
+      - { zh: 句中停顿半秒后再开口, en: pausing half a beat mid-line before continuing, usage: 欲言又止、审慎措辞 }
+      - { zh: 断断续续 / 惊慌结巴, en: halting and stammering, usage: 极度害怕、严寒发抖或撒谎 }
+      - { zh: 音量压低贴近耳畔, en: hushed low projection close to mic, usage: 密室私语、夜间哄睡 }
+      - { zh: 音量突然拔高破音, en: sudden sharp spike in volume, usage: 惊恐尖叫转折 }
+      - { zh: 前半句咆哮，最后两字转为无助哭腔, en: yelling the start then breaking into a helpless whimper, usage: 高阶戏剧层次演绎 }
+      - { zh: 二人声音略有重叠, en: voices slightly overlapping, usage: 真实争吵或熟人抢话 }
+      - { zh: 话未说完被对方强行打断, en: cut off mid-sentence by the next speaker, usage: 激烈交锋、审讯压制 }
+      - { zh: 多人齐声高喊 / 异口同声, en: speaking / shouting in unison, usage: 口号、聚会干杯、童声齐答 }
+      - { zh: 含着食物模糊不清地应答, en: muffled reply with mouth full, usage: 吃播、餐桌生活烟火气 }
+  - name_zh: 呼吸气口与生理副语言
+    name_en: Breaths & Non-Verbal Vocalizations
+    tier: core
+    keywords:
+      - { zh: 先轻叹一口气, en: lets out a soft sigh first, usage: 开口前自然铺垫 }
+      - { zh: 长长地吐出一口浊气, en: exhales a long weary breath, usage: 卸下重担、精疲力竭 }
+      - { zh: 说话期间伴有轻微吸气声, en: audible natural breaths between phrases, usage: 真人近麦感 }
+      - { zh: 倒吸一口凉气, en: gasps sharply, usage: 惊吓或突发转折 }
+      - { zh: 急促喘息 / 呼吸颤抖, en: heavy panting / shaky breathing, usage: 奔跑后、极度恐惧 }
+      - { zh: 屏住呼吸后猛然大口换气, en: holds breath then gasps for air, usage: 浮出水面、劫后余生 }
+      - { zh: 轻笑一声 / 扑哧笑出声, en: chuckles softly / bursts into a short laugh, usage: 播客对谈、松弛互动 }
+      - { zh: 爽朗大笑 / 哄堂笑声, en: hearty belly laugh, usage: 喜剧聚会、豪爽重逢 }
+      - { zh: 低沉冷笑 / 鼻腔轻哼（“哼”）, en: low cold chuckle / derisive snort, usage: 轻蔑反派、傲娇不屑 }
+      - { zh: 苦笑两声 / 自嘲轻笑, en: bitter wry laugh, usage: 无奈认输、悲剧反讽 }
+      - { zh: 破涕为笑, en: laughs through tears, usage: 误会解除、重逢拥抱 }
+      - { zh: 压抑的低声抽泣 / 呜咽声, en: muffled sobbing / whimpering, usage: 躲在角落哭泣、捂嘴哭 }
+      - { zh: 鼻酸吸鼻子声, en: soft sniffling sound, usage: 委屈强忍眼泪细节 }
+      - { zh: 轻“啧”一声 / 清了清嗓子, en: clicks tongue softly / clears throat, usage: 不耐烦或开口准备 }
+      - { zh: 干咳两声 / 剧烈呛咳, en: dry cough / harsh coughing fit, usage: 烟尘环境、病弱角色或尴尬掩饰 }
+      - { zh: 痛苦闷哼一声, en: lets out a muffled groan of pain, usage: 受伤摔倒、撞击吃痛 }
+      - { zh: 紧张吞咽口水声, en: audible nervous gulp, usage: 悬疑对峙、嘴馋特写 }
+      - { zh: 困倦打哈欠声, en: sleepy yawn, usage: 清晨起床、深夜值班 }
+      - { zh: 突然打喷嚏声, en: sudden sneeze, usage: 着凉喜剧桥段、灰尘反应 }
+      - { zh: 惊呼一声（“啊！”）, en: short startled exclamation, usage: 突发险情瞬态人声 }
+      - { zh: 疑惑鼻音（“嗯？” / “咦？”）, en: "questioning nasal hum (Hmm?)", usage: 发现异常微表情配音 }
+      - { zh: 赞叹气音（“哇……”）, en: "awed breathy murmur (Whoa...)", usage: 奇观推镜、开箱惊艳 }
+      - { zh: 嘘声示意安静（“嘘——”）, en: "prolonged shushing sound (Shhh)", usage: 潜行躲避、悬疑噤声 }
+      - { zh: 咬牙发力低喝声, en: strained effort grunt, usage: 搬重物、拔剑挥砍发力 }

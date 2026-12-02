@@ -1,0 +1,86 @@
+id: music_score
+title_zh: 配乐曲风、50种常用配器与混音避让
+title_en: Music Genres, 50 Instruments, Tempo & Mix Ducking
+placement: 在配乐进入、转折或结束处描述。推荐结构（50~85 字）：「风格与情绪 + 主奏/伴奏乐器奏法分工 + 近似速度/拍号/调式 + 与人声的音量主次及收束」。
+writing_tip: 弦乐群、钢琴、大提琴、合成器 Pad、木吉他、铜管、定音鼓以及古筝、琵琶、竹笛、二胡等中西乐器的音色辨识度极佳；有人说话时显式写明“音量压低铺在对白下方”可有效避免配乐盖过台词。
+groups:
+  - name_zh: 影视、商业与播客高频曲风流派
+    name_en: Cinematic, Commercial & Podcast Genres
+    tier: core
+    keywords:
+      - { zh: 悬疑压抑的暗黑氛围配乐, en: dark suspenseful ambient underscore, usage: 刑侦、密室、惊悚悬念铺底 }
+      - { zh: 舒缓略带忧伤的电影抒情配乐, en: gentle melancholic cinematic score, usage: 离别、回忆、内心独白 }
+      - { zh: 温暖治愈的原声轻音乐, en: warm healing acoustic underscore, usage: 亲情日常、生活Vlog、公益片 }
+      - { zh: 轻松俏皮的喜剧小品配乐, en: lighthearted quirky comedic cue, usage: 欢喜冤家、萌宠、搞笑短剧 }
+      - { zh: 恢弘磅礴的史诗交响管弦乐, en: grand sweeping epic orchestral score, usage: 战争场面、高燃预告片、结局升华 }
+      - { zh: 苍凉悠远的国风/古风器乐配乐, en: evocative traditional Chinese guofeng score, usage: 古装权谋、武侠仙侠、历史解说 }
+      - { zh: 慵懒松弛的深夜都市爵士乐（Cool Jazz）, en: smoky late-night lounge jazz, usage: 咖啡馆、酒吧夜谈、高端商业片 }
+      - { zh: 清新明快的独立民谣流行（Indie Folk Pop）, en: bright upbeat indie folk-pop, usage: 旅行频道、夏日饮品广告 }
+      - { zh: 柔和松弛的 Lo-Fi 律动伴奏, en: chill lo-fi hip-hop study beat, usage: 科技/读书播客铺底背景乐 }
+      - { zh: 紧张急促的赛博电子脉冲配乐, en: tense driving cyberpunk synth pulse, usage: 黑客攻防、倒计时救援、科幻 }
+      - { zh: 复古 70/80 年代合成波/放克律动（Retro Funk）, en: upbeat retro 70s funk / 80s synthwave, usage: 复古电台 Jingle、潮流电商短片 }
+      - { zh: 充满活力的现代流行摇滚乐, en: energetic modern pop-rock groove, usage: 汽车运动广告、热血青春片 }
+      - { zh: 法式轻快浪漫的三拍子华尔兹, en: charming French acoustic waltz in 3/4, usage: 烘焙甜品、欧式街头文艺片 }
+      - { zh: 诡异冰冷的心理惊悚无调性配乐, en: eerie dissonant psychological horror drone, usage: 规则怪谈、惊悚反转 }
+  - name_zh: 西洋弦乐、键盘与竖琴声部（含具体奏法）
+    name_en: Orchestral Strings, Piano & Harp Articulations
+    tier: core
+    keywords:
+      - { zh: 钢琴轻柔的分解和弦铺陈, en: soft flowing piano arpeggios, usage: 对白铺底最安全、最不抢人声的配器 }
+      - { zh: 钢琴高音区稀疏清冷的单音点缀, en: sparse delicate high-register piano notes, usage: 孤独感、悬疑留白 }
+      - { zh: 钢琴低音区沉重八度重音敲击, en: heavy low-octave piano strikes, usage: 命运感、危机降临 }
+      - { zh: 弦乐群柔和绵长的连弓长音铺底, en: warm sustained legato string section bed, usage: 电影叙事最稳妥的情感垫底声部 }
+      - { zh: 低音大提琴深沉悲悯的独奏旋律, en: mournful solo cello melody in low register, usage: 悲剧厚度与低频叙事张力 }
+      - { zh: 小提琴高亢激昂的旋律拉奏 / 高音刺耳颤音, en: soaring solo violin / tense high string tremolos, usage: 情感爆发或惊悚悬念推进 }
+      - { zh: 低音提琴沉稳拨弦与厚重低频支撑, en: upright double-bass pizzicato and deep foundation, usage: 爵士行走低音或悬疑暗涌 }
+      - { zh: 弦乐轻巧跳跃的拨奏（pizzicato）, en: sneaky playful plucked strings (pizzicato), usage: 试探潜入、轻喜剧与灵动节奏 }
+      - { zh: 竖琴清澈灵动的泛音与流水滑音, en: shimmering harp harmonics and glissandos, usage: 梦境转场、奇幻开场 }
+      - { zh: 钢片琴/八音盒晶莹清脆的高音旋律, en: crystalline celesta / vintage music-box melody, usage: 奇幻童话或悬疑反差 }
+      - { zh: 手风琴温暖悠扬的伴奏旋律, en: warm nostalgic accordion melody, usage: 欧式街头、年代怀旧 }
+      - { zh: 马林巴木琴清脆富有弹性的律动敲击, en: warm rhythmic marimba mallet patterns, usage: 科技商业短片、探索科普 }
+  - name_zh: 管乐、现代电声乐队与合成器音色
+    name_en: Winds, Brass, Band & Synthesizers
+    tier: core
+    keywords:
+      - { zh: 空灵朦胧的合成器长音铺底（synth pad）, en: atmospheric sustained synth pad drone, usage: 科幻氛围与弱铺底常用音色 }
+      - { zh: 清脆弹性的合成器短促拨奏（synth pluck）, en: crisp rhythmic synth pluck pulse, usage: 现代科技产品片、计时紧迫感 }
+      - { zh: 明亮抓耳的合成器主音旋律（synth lead）, en: bright expressive synth lead, usage: 电子流行片头、赛博主题 }
+      - { zh: 原声木吉他温暖指弹分解 / 明快扫弦, en: fingerpicked / strummed acoustic guitar, usage: 民谣旅行、生活方式短片 }
+      - { zh: 尤克里里轻快俏皮的伴奏与拍手声, en: bouncy ukulele strumming with hand claps, usage: 轻松 Vlog 片头 Jingle }
+      - { zh: 清音电吉他空间感琶音 / 失真电吉他强力 Riff, en: clean reverb electric guitar / distorted rock riff, usage: 后摇空间氛围或高燃动作段落 }
+      - { zh: 电贝斯弹性律动低音线（Groove Bassline）, en: punchy syncopated electric bassline, usage: 都市律动、播客片头驱动 }
+      - { zh: 铜管声部（圆号/长号/小号）辉煌厚重齐奏, en: noble French horn and brass section swells, usage: 史诗高潮、英雄登场 }
+      - { zh: 萨克斯慵懒感性的独奏旋律, en: smoky expressive tenor saxophone solo, usage: 雨夜侦探片、都市夜景 }
+      - { zh: 长笛轻盈吹奏 / 单簧管温润旋律 / 巴松幽默低音, en: airy flute / warm clarinet / quirky bassoon, usage: 动画与田园木管色彩声部 }
+      - { zh: 轻柔鼓刷（Brushes）与沙锤踩镲律动, en: "soft jazz drum brushes, shaker and hi-hat", usage: 不遮盖人声的轻巧节奏支撑 }
+      - { zh: 沉重定音鼓弱奏滚奏 / 大鼓震撼重击, en: ominous timpani rolls / booming taiko hits, usage: 战争场面、剧情转折重音卡点 }
+      - { zh: 空灵无词女高音美声吟唱 / 庄严混声合唱垫乐, en: ethereal wordless soprano / solemn choir pad, usage: 宿命悲剧、神话奇幻 }
+  - name_zh: 中国民族乐器与传统戏曲打击
+    name_en: Traditional Chinese Instruments
+    tier: specialized
+    keywords:
+      - { zh: 古筝清脆泛音点缀与流水刮奏, en: crisp guzheng harmonics and sweeping glissandos, usage: 国风仙侠、江南庭院场景 }
+      - { zh: 二胡凄美婉转的悲怆独奏拉弦, en: expressive mournful erhu solo melody, usage: 悲情古装、离别叙事 }
+      - { zh: 琵琶急促清脆的轮指与扫拂节奏, en: rapid crisp pipa tremolos and strums, usage: 紧张对决、武侠追击 }
+      - { zh: 竹笛清越悠长的山风旋律, en: clear soaring dizi bamboo flute melody, usage: 江湖远行、清晨山谷 }
+      - { zh: 洞箫低沉幽咽的气声吹奏, en: deep breathy xiao vertical flute, usage: 夜探古寺、孤寂萧瑟 }
+      - { zh: 古琴苍古克制的散音与泛音单音, en: sparse meditative guqin plucked notes, usage: 文人书房、禅意留白 }
+      - { zh: 三弦明快俏皮的市井弹拨与快板堂鼓, en: lively sanxian plucking with clappers and drum, usage: 京味胡同、古装市井喜剧 }
+      - { zh: 编钟庄重悠远的金属余音与一声低沉古钟, en: resonant bronze bianzhong chimes and temple bell, usage: 宫廷礼乐、真相揭晓 }
+      - { zh: 唢呐高亢穿云的爆发吹奏与锣鼓齐鸣, en: piercing suona blast with gongs and cymbals, usage: 民俗喜丧极强戏剧张力 }
+  - name_zh: 速度拍号调式与混音主次避让（防盖台词核心）
+    name_en: Tempo, Meter, Key & Mix Ducking Directives
+    tier: core
+    keywords:
+      - { zh: 约 60~72 BPM，4/4拍，D小调 / A小调, en: "around 60-72 BPM, 4/4, D minor / A minor", usage: 慢速叙事、悬疑或悲伤铺底 }
+      - { zh: 约 85~100 BPM，4/4拍，C大调 / G大调, en: "around 85-100 BPM, 4/4, C major / G major", usage: 自然中速生活剧与温暖口播 }
+      - { zh: 约 110~128 BPM，4/4拍，明快律动, en: "around 110-128 BPM, 4/4, upbeat driving tempo", usage: 商业快剪广告、运动科技感 }
+      - { zh: 3/4拍 / 6/8拍摇曳律动, en: 3/4 waltz / 6/8 swaying meter, usage: 圆舞曲、船歌或抒情叙事 }
+      - { zh: 宫商五声调式（如 D宫五声调式）, en: Chinese pentatonic mode, usage: 纯正国风旋律走向锚定 }
+      - { zh: 自由散板无明显节拍，仅作长音氛围铺垫, en: "free rubato tempo with no strict beat, ambient drone only", usage: 防止节拍鼓点干扰密集对白 }
+      - { zh: 音量压低铺在对白下方，不抢人声（low volume under voice）, en: "mixed low under dialogue, secondary to voice", usage: 有人说话时必写，防止 BGM 盖台词 }
+      - { zh: 片头响起 3 秒后自动压低避让人声并淡出, en: plays punchy intro then ducks under voice and fades, usage: 播客开场曲标准写法 }
+      - { zh: 无对白段落作为前景音乐饱满推起（featured foreground score）, en: swells into prominent foreground score during silent action, usage: 武打、转场与情绪高潮 }
+      - { zh: 作为场景内真实声源（如店内黑胶唱机/车内收音机播放）, en: diegetic music playing from an in-scene vinyl player / car radio, usage: 空间感极强的叙事配乐手法 }
+      - { zh: 随剧情层层渐强推进，在关键动作瞬间戛然而止, en: builds to a crescendo and cuts abruptly to silence on cue, usage: 签字、开门、惊悚反转 }
+      - { zh: 尾奏缓慢自然淡出 / 全程无背景音乐（纯器乐不含人声）, en: gentle tail fade-out / no background music throughout, usage: 收尾方式与排他控制 }

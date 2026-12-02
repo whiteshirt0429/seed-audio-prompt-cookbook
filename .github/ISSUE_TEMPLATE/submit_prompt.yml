@@ -1,0 +1,39 @@
+name: 投稿提示词模板或高频关键词 (Submit Prompt / Keyword)
+description: 提交经过实测的 Seed Audio 1.5 提示词模板、声学配方或踩坑案例
+title: "[Submission] "
+labels: ["submission"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 投稿类型 (Category)
+      options:
+        - 场景模板 (Scene Template)
+        - 高频关键词 / 组合配方 (Keyword / Preset Recipe)
+        - 报错与避坑案例 (Troubleshooting / Anti-pattern)
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: 适用模态 (Mode)
+      options:
+        - T2A (文生音频)
+        - TV2A (视频参考配音)
+        - TAV2A (视频 + 参考音色克隆)
+        - STEM (自然语言多轨分离)
+        - Video Translation (多语种视频翻配)
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: 完整提示词或词条内容 (Prompt / Keywords)
+      description: 请粘贴完整可复现的原创提示词（需要发声朗读的台词请使用双引号包裹）
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: 实测平台与听感说明 (Surface & Notes)
+      placeholder: 例如：即梦网页版 / 剪映专业版 / fal API，时长 20s，一次直出无抢拍

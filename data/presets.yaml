@@ -1,0 +1,131 @@
+version: "1.5.0"
+usage_guides:
+  voice:
+    where: "固定声线词放在角色首次出场圆括号 `（...）` 内；情绪、语速、呼吸与电话/隔门滤波放在括号外、冒号前。"
+    how_many: "括号内选 **3 ~ 5 个词**（18~30 字）；括号外每句选 **1 ~ 3 个动作/语气词**（6~22 字）。切忌堆砌超过 6 个形容词引发提示词疲劳。"
+    priority: "`1. 年龄性别` → `2. 音区厚薄` → `3. 颗粒/鼻音/气声` → `4. 稳定气质` → `5. 口音或 @音频X`"
+  music:
+    where: "全片贯通配乐放在开场 `[0.0s:总时长s]` 铺底段；分段换曲或高潮推起放在对应时间窗开头。"
+    how_many: "每次进入选 **4 个要素**（50~85 字）：`1 个情绪曲风` + `1~3 件主伴奏乐器及奏法` + `近似 BPM/拍号/调式` + `1 句人声避让或前景声明`。"
+    priority: "`1. 曲风情绪` → `2. 主奏乐器奏法` → `3. 铺底伴奏声部` → `4. BPM/拍号/调式` → `5. 铺底避让 / 前景推起 / 收束方式`"
+  sfx:
+    where: "紧贴在对应台词前后，或放在独立动作时间段 `[起点s:终点s]` 内。"
+    how_many: "单次事件 **12 ~ 35 字**；同一时间窗只写 **1 ~ 2 个核心发声动作**，避免把五个不相干声响挤在 2 秒内。"
+    priority: "`1. 时序/交叠连接词` → `2. 接触双方物理材质` → `3. 动作机制与次数` → `4. 起音质地与离开收束`"
+  ambience:
+    where: "放在整条 Prompt 开篇第一句先确立空间声场，仅在推门切景或时空转换时补一句 `环境转向……`。"
+    how_many: "每次空间定义选 **2 ~ 3 个词**（25~55 字）：`1 个具体建筑/户外空间` + `1 个混响远近特征` + `1 个持续底声`。"
+    priority: "`1. 具体物理空间` → `2. 混响干湿/贴耳度` → `3. 持续自然/城市底噪` → `4. 持续范围（持续到结束）`"
+
+preset_packs:
+  voice:
+    - name: 深夜电台松弛女主播
+      scene: 文化播客 / 情感夜话 / 品牌故事旁白
+      snippet_zh: "青年女性，嗓音温润柔和，轻微气泡音，富有磁性，知性松弛"
+      snippet_en: "young adult female, warm velvety voice, subtle vocal fry, magnetic and poised"
+    - name: 硬汉刑警 / 沧桑侦探
+      scene: 悬疑犯罪短剧 / 黑色电影独白
+      snippet_zh: "中年男性，嗓音低沉粗粝，略带烟嗓沙哑，气质沉稳有压迫感"
+      snippet_en: "middle-aged male, deep gravelly baritone, smoky rasp, composed and commanding"
+    - name: 清冷古风女剑客
+      scene: 武侠仙侠 / 古装权谋对手戏
+      snippet_zh: "青年女性，声线清亮偏冷，吐字干脆利落，气质疏离克制"
+      snippet_en: "young adult female, clear cool timbre, crisp delivery, stoic and detached"
+    - name: 少年感热血男主
+      scene: 漫剧二次元 / 奇幻冒险 / 校园剧
+      snippet_zh: "少年男性，声线明亮清脆，轻微鼻音，阳光有活力"
+      snippet_en: "teenage boy, bright crisp voice, slight nasal resonance, energetic and earnest"
+    - name: 川渝爽利闺蜜
+      scene: 方言生活喜剧 / 市井日常短剧
+      snippet_zh: "青年女性，声线爽利响亮，略带鼻音，活泼跳脱，四川话口音"
+      snippet_en: "young adult female, brisk lively voice, slight nasal tone, Sichuan dialect"
+    - name: 慈祥讲古长者
+      scene: 历史纪录片 / 童话绘本 / 家族回忆
+      snippet_zh: "老年男性，嗓音醇厚低沉，略微苍老沙哑，温和慈祥"
+      snippet_en: "elderly male, rich low voice, slightly weathered rasp, warm and kindly"
+    - name: 阴冷幕后反派大佬
+      scene: 商战摊牌 / 密室审讯对峙
+      snippet_zh: "中老年男性，音调偏低，声线平滑阴冷，慢条斯理自带威压感"
+      snippet_en: "older male, low register, icy smooth timbre, unhurried and menacing"
+    - name: 无感情科幻 AI 终端
+      scene: 太空舱告警 / 赛博客服 / 系统宣判
+      snippet_zh: "青年女性，中高音区，声线平滑机械无起伏，标准普通话"
+      snippet_en: "young adult female, mid-high register, flat synthetic robotic tone, even pacing"
+
+  music:
+    - name: 悬疑暗涌低频铺底（不抢对白）
+      scene: 探案推理 / 密谈对峙
+      snippet_zh: "悬疑压抑的影视配乐，低音大提琴绵长拉奏搭配空灵合成器低频长音，约 64 BPM，4/4拍，D小调，音量压低铺在对白下方不抢人声。"
+      snippet_en: "Dark suspenseful underscore, sustained low cello bow and subtle synth drone, 64 BPM, 4/4, D minor, mixed low under dialogue."
+    - name: 温暖晨间咖啡原声爵士
+      scene: 商业生活方式广告 / Vlog 旁白
+      snippet_zh: "慵懒温暖的都市爵士轻音乐，原声木吉他柔和指弹搭配轻巧鼓刷律动，约 76 BPM，4/4拍，C大调，压在人声下方铺底，尾奏自然淡出。"
+      snippet_en: "Warm morning café jazz, fingerpicked acoustic guitar and soft drum brushes, 76 BPM, 4/4, C major, low under voice, gentle fade-out."
+    - name: 国风悲怆二胡古筝叙事
+      scene: 古装虐心离别 / 历史人物独白
+      snippet_zh: "舒缓凄美的古风器乐配乐，二胡拉出婉转悲怆的主旋律，古筝泛音轻柔点缀，弦乐长音垫底，约 68 BPM，4/4拍，压低铺在对白下方。"
+      snippet_en: "Melancholic traditional Chinese score, mournful solo erhu with delicate guzheng harmonics and warm string pad, 68 BPM, 4/4, low under voice."
+    - name: 高燃武打琵琶战鼓（无台词前景）
+      scene: 动作交锋 / 追逐高潮蒙太奇
+      snippet_zh: "紧张激昂的国风动作配乐，急促琵琶轮指与沉重堂鼓重击交织推进，约 124 BPM，4/4拍，作为无对白段落前景音乐饱满推起，收招瞬间戛然而止。"
+      snippet_en: "Driving wuxia action score, rapid pipa tremolos and booming war drums, 124 BPM, 4/4, prominent foreground score cutting abruptly on the final blow."
+    - name: 播客现代电子片头曲（3秒自动避让）
+      scene: 双人播客 Cold Open / 科技频道开场
+      snippet_zh: "短促有弹性的现代合成器拨奏与电贝斯律动片头曲，约 112 BPM，4/4拍，大调，开场响起 3 秒后迅速压低退至人声下方并悄然淡出。"
+      snippet_en: "Short punchy synth pluck and electric bass podcast sting, 112 BPM, 4/4, major key, ducks cleanly under the host's first word and fades out."
+    - name: 治愈极简钢琴独奏铺底
+      scene: 深夜读书 / 独白书信 / 公益短片
+      snippet_zh: "宁静治愈的钢琴独奏缓缓淡入，以稀疏温润的分解和弦轻声铺陈，自由散板无明显鼓点，始终极轻地垫在旁白下方，结尾自然淡出。"
+      snippet_en: "Intimate solo piano underscore, sparse warm arpeggios in free rubato with no percussion, kept very soft beneath narration, fading gently."
+
+  sfx:
+    - name: 冰饮商业广告微距三连
+      scene: 饮料 / 咖啡 / 啤酒硬广特写
+      snippet_zh: "先是冰镇易拉罐拉环啪一声清脆开启与嘶嘶气泡声，紧接着三颗冰块叮当落入玻璃杯壁，随后冷饮咕嘟倾倒进杯中，倒满瞬间立即收住。"
+      snippet_en: "First a crisp chilled can tab pop and fizz, immediately followed by ice cubes clinking into glass, then a rich liquid pour stopping cleanly."
+    - name: 悬疑走廊逼近与开门链
+      scene: 惊悚探案 / 密室潜入
+      snippet_zh: "走廊远处清脆的皮鞋脚步声由远及近停在门前，随后金属门锁咔哒转动一声，老旧木门发出悠长吱呀声缓慢推开。"
+      snippet_en: "Crisp leather footsteps approach down the corridor and stop, followed by a metallic latch click and an old wooden door creaking open slowly."
+    - name: 职场审阅甩合同与签字链
+      scene: 商战律政短剧 / 审讯室对手戏
+      snippet_zh: "句首伴随着厚纸质卷宗啪地摔在桌面声，说话期间夹杂纸页快速翻动摩挲声，句尾紧接着钢笔尖在纸面利落签字的沙沙声。"
+      snippet_en: "Starts with a thick folder slapping onto the desk, rapid page turning under speech, ending with crisp pen strokes signing paper."
+    - name: 武侠亮剑与交锋急停链
+      scene: 古装刀剑对决 / 动作动漫
+      snippet_zh: "先是一声清脆悠长的长剑出鞘金属龙吟声，随后密集响起凌厉的刀剑交击火花声与破空声，最后靴底在碎石地面急滑三尺停住。"
+      snippet_en: "A ringing metallic sword unsheathing, followed by rapid blade clashes and sharp air slashes, ending with boots skidding across gravel to a halt."
+    - name: 漫剧/短剧反转卡点转场链
+      scene: 快节奏爽剧 / 悬念黑场收尾
+      snippet_zh: "反向吸气爬升特效音（Riser）迅速推高，在台词最后一字落下瞬间接一记沉重低频重击（Boom），随后瞬间归于纯静留白。"
+      snippet_en: "A sharp rising tension whoosh peaking into a deep sub-bass boom impact right on the final syllable, dropping into dead silence."
+    - name: 办公室日常近景微动作链
+      scene: 现代都市对谈 / 双人播客互动
+      snippet_zh: "说话期间伴随着轻微衣物布料摩擦声与转椅轻响，句中停顿处传来陶瓷咖啡杯轻放木质桌面的咔哒声。"
+      snippet_en: "Accompanied by subtle clothing rustle and chair creak while speaking, with a ceramic mug set gently onto the wooden desk during a pause."
+
+  ambience:
+    - name: 纯净播客录音棚干声
+      scene: 播客对谈 / 精品有声书 / 课程口播
+      snippet_zh: "安静专业的室内录音棚，声场干净贴耳，极低电平录音室底噪，无明显空间混响，持续到结束。"
+      snippet_en: "Quiet treated recording studio, dry close-mic soundstage with an ultra-low noise floor and no room reverb throughout."
+    - name: 雨夜木质书房贴耳密谈
+      scene: 悬疑夜话 / 侦探事务所 / 温情回忆
+      snippet_zh: "深夜狭窄的木质书房内，室内人声干涩贴耳，窗外持续传来淅淅沥沥的雨打玻璃声与极远处隐约闷雷，持续到结束。"
+      snippet_en: "Inside a small wooden study at night, dry intimate interior acoustics with steady rain pattering against window glass and distant thunder throughout."
+    - name: 空旷水泥地下车库冷回声
+      scene: 警匪交易 / 追逃对峙
+      snippet_zh: "空旷阴冷的水泥地下车库内，说话与动作均带有明显的硬质墙面反射长回声，伴随微弱通风管道低频嗡鸣。"
+      snippet_en: "Cavernous concrete underground parking garage, distinct cold reflective reverb on voices and footsteps with a faint ventilation hum."
+    - name: 夏日市井老巷蝉鸣烟火气
+      scene: 生活喜剧 / 青春校园 / 方言短剧
+      snippet_zh: "室外午后老街巷弄，持续响亮的夏日树荫蝉鸣底噪，夹杂远处街道隐约车流与市井人声，持续到结束。"
+      snippet_en: "Outdoor summer afternoon alleyway, steady cicada chorus overhead with faint distant street traffic and neighborhood chatter throughout."
+    - name: 近地轨道科幻金属控制舱
+      scene: 硬核科幻广播剧 / 机甲舰桥
+      snippet_zh: "密闭金属控制舱内部，人声带轻微金属舱壁短共鸣，背景贯穿低沉平稳的生命维持系统嗡鸣与微弱电子遥测脉冲声。"
+      snippet_en: "Enclosed metallic spacecraft control cabin, tight metallic room reflection with steady low life-support hum and faint telemetry pulses."
+    - name: 热闹江湖客栈酒馆底声
+      scene: 古装武侠群戏 / 饭局交锋
+      snippet_zh: "热闹喧嚣的木结构酒馆大堂内，背景持续铺垫邻桌食客嘈杂低语声、碗碟酒杯轻碰声与伙计远处招呼声，压在主角对话下方。"
+      snippet_en: "Bustling wooden tavern hall, continuous background bed of crowd murmur, clinking bowls and cups kept low beneath the main dialogue."

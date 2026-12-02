@@ -1,0 +1,117 @@
+id: speaker_profile
+title_zh: 说话人固有声线与角色画像
+title_en: Speaker Stable Vocal Profile
+placement: 首次出场时放在角色名后的圆括号内：角色名（年龄性别，音域厚薄，声带颗粒质感，声音气质，口音/@音频X），后续出场直接复用角色名。
+writing_tip: 角色括号内建议挑选 3~5 个具体的物理声线词（如“嗓音低沉”“轻微鼻音”“轻微沙哑”“富有磁性”），替代“声音好听”等笼统形容词，真人辨识度会显著提升。
+groups:
+  - name_zh: 年龄段与性别基底
+    name_en: Age & Gender Baseline
+    tier: core
+    note: 决定基频区间与共振峰的基础锚点。
+    keywords:
+      - { zh: 青年男性, en: young adult male (20s), usage: 20-30岁男主、播客主持、青年角色 }
+      - { zh: 青年女性, en: young adult female (20s), usage: 20-30岁女主、广告旁白、年轻主播 }
+      - { zh: 中年男性, en: middle-aged male (35-50), usage: 成熟稳重男声、主管、刑警或父亲角色 }
+      - { zh: 中年女性, en: middle-aged female (35-50), usage: 知性/母亲/职场高管女声 }
+      - { zh: 中青年男性, en: late-20s to 30s male, usage: 兼顾青年朝气与轻熟感 }
+      - { zh: 中青年女性, en: late-20s to 30s female, usage: 都市轻熟女声、主播、白领 }
+      - { zh: 中老年男性, en: late-50s older male, usage: 资深学者、老领导、父亲角色 }
+      - { zh: 中老年女性, en: late-50s older female, usage: 威严长辈、传统家庭母亲 }
+      - { zh: 老年男性, en: elderly male (65+), usage: 苍老长者、历史回忆旁白 }
+      - { zh: 老年女性, en: elderly female (65+), usage: 慈祥老妇或苍老威严声线 }
+      - { zh: 少年男性, en: teenage boy (13-18), usage: 变声期后清亮单薄少年感 }
+      - { zh: 少女 / 少年女性, en: teenage girl (13-18), usage: 清脆活泼青春期女声 }
+      - { zh: 小男孩, en: young boy (6-11), usage: 清澈稚嫩男童声 }
+      - { zh: 小女孩, en: little girl (6-11), usage: 甜美纯真女童声 }
+      - { zh: 幼童 / 奶声童音, en: toddler / babyish child voice, usage: 3-5岁软糯奶音、绘本角色 }
+      - { zh: 性别中性声线, en: androgynous neutral voice, usage: 少年反串、AI灵体或机甲系统 }
+  - name_zh: 音域声部与厚薄明暗
+    name_en: Pitch Register & Brightness
+    tier: core
+    keywords:
+      - { zh: 嗓音低沉, en: deep low-pitched voice, usage: 悬疑、纪录片旁白、沉稳角色常用 }
+      - { zh: 嗓音偏低 / 音调偏低, en: slightly low register, usage: 自然偏低不夸张 }
+      - { zh: 音调偏高 / 嗓音偏高, en: slightly high register, usage: 外向急切或喜剧人物 }
+      - { zh: 嗓音浑厚, en: rich full-bodied voice, usage: 胸腔共鸣饱满、纪录片旁白 }
+      - { zh: 嗓音醇厚, en: mellow resonant voice, usage: 高端商业广告、年代剧旁白 }
+      - { zh: 声线清亮 / 嗓音清亮, en: clear ringing voice, usage: 穿透力强、古风少侠/女主 }
+      - { zh: 嗓音明亮 / 声线明亮, en: bright vibrant voice, usage: 商业TVC、开朗主持 }
+      - { zh: 嗓音柔和 / 声线柔和, en: soft gentle timbre, usage: 治愈播客、情感对手戏 }
+      - { zh: 嗓音温润, en: warm jade-like timbre, usage: 儒雅公子、知性讲述者 }
+      - { zh: 清脆通透, en: crisp transparent timbre, usage: 高频干净无闷感、少女或童声 }
+      - { zh: 嗓音偏粗 / 声线偏粗, en: thick broad vocal cords, usage: 壮汉、豪爽北方角色 }
+      - { zh: 嗓音偏细 / 声线偏细, en: slender thin voice, usage: 内向敏感或年轻纤细感 }
+      - { zh: 声线尖细 / 尖锐, en: shrill high-pitched voice, usage: 夸张反派、卡通妖精或惊恐角色 }
+      - { zh: 声线单薄, en: light thin projection, usage: 虚弱病患、怯懦少年 }
+      - { zh: 胸腔共鸣明显, en: strong chest resonance, usage: 近麦磁性男低音、深夜电台 }
+      - { zh: 头腔共鸣明亮, en: bright head-voice resonance, usage: 美声唱段、礼仪播报 }
+      - { zh: 男低音 / 深沉低音炮, en: deep bass-baritone, usage: 预告片史诗旁白、冷酷统帅 }
+      - { zh: 清亮女高音 / 假声哼鸣, en: lyrical soprano / falsetto, usage: 歌剧垫乐、奇幻吟唱 }
+  - name_zh: 颗粒质感与声带特征
+    name_en: Vocal Texture & Grain
+    tier: core
+    keywords:
+      - { zh: 轻微沙哑 / 略带沙哑, en: slightly husky / lightly raspy, usage: 真人生活感与故事感首选 }
+      - { zh: 沙哑 / 嗓音嘶哑, en: raspy / hoarse voice, usage: 沧桑硬汉、哭喊过后或老者 }
+      - { zh: 轻微鼻音 / 有鼻音, en: slight nasal resonance, usage: 极高辨识度真人特征、亲昵或憨厚 }
+      - { zh: 鼻音较重, en: pronounced nasal tone, usage: 感冒状态、闷声抱怨或喜剧角色 }
+      - { zh: 有磁性 / 富有磁性, en: magnetic captivating timbre, usage: 电台主理人、成熟男女主 }
+      - { zh: 轻微气泡音, en: subtle vocal fry, usage: 近麦松弛感、深夜播客、耳语质感 }
+      - { zh: 烟嗓质感, en: smoky textured vocal, usage: 独立摇滚/爵士演唱、故事感女中音 }
+      - { zh: 颗粒感明显, en: distinct vocal grain, usage: 胶片电影人物、粗粝真实感 }
+      - { zh: 粗粝 / 粗犷豪放, en: gravelly rugged voice, usage: 江湖武侠、战场老兵 }
+      - { zh: 带气声 / 气音明显, en: breathy airy vocal, usage: 悬疑耳语、柔美民谣演唱或虚弱伤员 }
+      - { zh: 丝绒般顺滑, en: velvety smooth timbre, usage: 奢侈品/香水商业广告 }
+      - { zh: 干涩紧绷, en: dry taut voice, usage: 极度缺水、焦虑受审或心理压迫 }
+      - { zh: 苍老虚弱 / 声线发飘, en: frail wavering aged voice, usage: 重病长者、临终嘱托 }
+      - { zh: 甜美清脆 / 软糯, en: sweet crisp / soft plush tone, usage: 恋爱轻喜剧、萌系虚拟IP }
+      - { zh: 稚嫩奶气, en: innocent childlike timbre, usage: 儿童科普、动画幼崽配音 }
+      - { zh: 空灵缥缈, en: ethereal airy voice, usage: 奇幻神明、梦境画外音、美声吟唱 }
+      - { zh: 金属质感冷硬, en: cold metallic edge, usage: 铁血机甲、冷酷杀手 }
+      - { zh: 圆润饱满, en: rounded warm projection, usage: 纪录片解说、温和长辈 }
+      - { zh: 平滑机械 / 吐字均匀无起伏, en: flat synthetic robotic tone, usage: AI 客服、飞船终端、电梯播报 }
+      - { zh: 电子合成重音, en: vocoder / cybernetic vocal texture, usage: 赛博朋克义体人、机械守卫 }
+      - { zh: 戏腔韵白质感, en: traditional opera rhythmic cadence, usage: 国风戏曲念白、古装梨园角色 }
+      - { zh: 洪亮浑厚 / 穿透力强, en: booming resonant projection, usage: 广场演讲、将领号令 }
+  - name_zh: 声音气质与稳定人设
+    name_en: Vocal Persona & Demeanor
+    tier: common
+    keywords:
+      - { zh: 沉稳 / 气质沉稳, en: calm composed demeanor, usage: 严肃叙事、理性对谈首选气质 }
+      - { zh: 成熟稳重, en: mature grounded, usage: 职场主管、长辈、严肃叙事 }
+      - { zh: 温和 / 气质温和, en: gentle mild-mannered, usage: 访谈主理人、心理咨询 }
+      - { zh: 亲和自然, en: warm approachable, usage: 生活Vlog、客服引导 }
+      - { zh: 知性优雅, en: intellectual poised, usage: 文化播客、商业讲师 }
+      - { zh: 职业干练 / 利落, en: crisp professional briskness, usage: 律政剧、新闻连线、特工汇报 }
+      - { zh: 朴实 / 憨厚, en: earnest down-to-earth, usage: 市井生活剧、年代剧角色 }
+      - { zh: 清冷 / 疏离, en: cool detached, usage: 高冷角色、悬疑旁白 }
+      - { zh: 温婉 / 娇柔, en: graceful tender, usage: 古风女主、情感对手戏 }
+      - { zh: 阳光有活力, en: sunny energetic, usage: 运动广告、校园少年 }
+      - { zh: 大大咧咧 / 豪爽, en: carefree boisterous, usage: 喜剧搭档、江湖朋友 }
+      - { zh: 慵懒松弛, en: laid-back languid, usage: 深夜电台、文艺短片 }
+      - { zh: 威严 / 自带压迫感, en: authoritative commanding, usage: 上位者、审讯官、史诗帝王 }
+      - { zh: 阴冷狡黠, en: icy cunning, usage: 幕后反派、悬疑对峙 }
+      - { zh: 儒雅书卷气, en: scholarly refined, usage: 古装文人、历史人文解说 }
+      - { zh: 圆滑世故 / 市侩, en: slick worldly-wise, usage: 掌柜、商贩、黑色幽默配角 }
+      - { zh: 怯懦拘谨, en: timid hesitant demeanor, usage: 职场新人、受惊证人 }
+      - { zh: 傲娇跳脱, en: sassy lively, usage: 漫剧二次元角色、轻喜剧女主 }
+      - { zh: 慈祥温暖, en: kindly warm-hearted, usage: 祖辈讲故事、公益短片 }
+      - { zh: 沧桑疲惫, en: world-weary weathered, usage: 黑色电影侦探、末日幸存者 }
+      - { zh: 俏皮灵动, en: playful sprightly, usage: 动画精灵、儿童节目主持 }
+      - { zh: 克制隐忍, en: stoic restrained, usage: 谍战潜伏、悲剧独白 }
+  - name_zh: 播讲与行业声线原型
+    name_en: Broadcast & Archetype Roles
+    tier: specialized
+    keywords:
+      - { zh: 纪录片解说旁白, en: documentary narrator, usage: 客观克制、空间留白感强 }
+      - { zh: 深夜情感电台主播, en: late-night radio host, usage: 近麦温暖、气声与停顿细腻 }
+      - { zh: 悬疑有声书演播者, en: thriller audiobook narrator, usage: 擅长压低声线制造悬念 }
+      - { zh: 新闻现场连线记者, en: live field reporter, usage: 语速紧凑、带环境紧迫感 }
+      - { zh: 体育赛事激情解说, en: energetic sports commentator, usage: 高音区爆发力与快速连珠炮 }
+      - { zh: 商业品牌TVC配音, en: luxury brand commercial VO, usage: 丝绒质感、从容笃定 }
+      - { zh: 绘本故事讲述人, en: children's storybook narrator, usage: 语调起伏鲜明、亲切生动 }
+      - { zh: 航空塔台/舰桥调度员, en: air-traffic / bridge controller, usage: 冷静简练、专业术语干脆 }
+      - { zh: 脱口秀/漫才搭档, en: stand-up comedy / podcast co-host, usage: 生活化接梗、停顿节奏感强 }
+      - { zh: 博物馆/文旅导览员, en: museum audio-guide narrator, usage: 温和舒缓、娓娓道来 }
+      - { zh: 法庭质证/审讯官, en: courtroom interrogator, usage: 咬字锋利、节奏步步紧逼 }
+      - { zh: 智能座舱/服务广播女声, en: public transit / smart-cabin PA voice, usage: 中性标准、清晰提示感 }

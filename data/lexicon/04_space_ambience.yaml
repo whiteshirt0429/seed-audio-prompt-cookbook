@@ -1,0 +1,83 @@
+id: space_ambience
+title_zh: 声学空间、环境声景与通道滤波
+title_en: Acoustic Space, Ambience Beds & Channel Filters
+placement: 全局开场（在第一句对白前先确立物理空间与底声）及场景发生真实切换时（“环境转向……”）。同一空间全篇只写一次。
+writing_tip: 模型对具体物理空间和传输介质十分敏感：写明“木质小房间贴耳干声”或“空旷地下车库长回声”即可自然改变人声反射，无需填写混音台湿声参数。若需纯净口播，显式写明“极低电平录音室底噪，声场干净通透”。
+groups:
+  - name_zh: 室内物理空间与混响声场
+    name_en: Room Acoustics & Reverb
+    tier: core
+    keywords:
+      - { zh: 安静室内，声场干净贴耳，无明显混响, en: "quiet treated studio, dry close-mic sound", usage: 播客、有声书、商业口播首选 }
+      - { zh: 极低电平录音室底噪，声场干净通透, en: "ultra-low studio noise floor, clean transparent soundstage", usage: 抑制多余环境杂音，保持人声干净 }
+      - { zh: 狭窄木质房间，声音干涩紧凑, en: "small wooden room, tight dry acoustics", usage: 密谈、卧室内景 }
+      - { zh: 温馨客厅/书房，柔和短混响与挂钟滴答底声, en: cozy living room / study with soft short reverb, usage: 家庭日常、深夜阅读 }
+      - { zh: 瓷砖浴室/洗手间，高频反射明亮的湿混响, en: tiled bathroom with bright reflective slapback reverb, usage: 洗漱独白、镜前戏 }
+      - { zh: 空旷水泥地下车库，绵长冰冷的反射回声, en: concrete underground garage with long cold echo, usage: 追逐、交易对峙 }
+      - { zh: 狭长楼道/楼梯间，脚步与说话带空洞回响, en: narrow stairwell with hollow echoing reflections, usage: 悬疑上下楼、邻里争执 }
+      - { zh: 密闭金属电梯轿厢，声场收紧伴随低频运行嗡鸣, en: enclosed metal elevator cab with tight acoustics and hum, usage: 职场偶遇、密闭惊悚 }
+      - { zh: 冷冽审讯室/病房，硬质墙面冷硬短混响, en: stark interrogation room / ward with hard reflections, usage: 刑侦审讯、医疗剧 }
+      - { zh: 高挑教堂/古老石廊，庄严悠长的穹顶大混响, en: high stone cathedral / corridor with long solemn decay, usage: 史诗对峙、古典婚礼 }
+      - { zh: 幽深山洞/地下墓穴，阴冷潮湿的多重回声与水滴余响, en: damp cavern / tomb with deep echoing reflections, usage: 探险、奇幻地牢 }
+      - { zh: 大型体育馆/演播大厅，开阔场馆混响与观众席底噪, en: indoor arena / auditorium with wide hall reverb, usage: 发布会、赛事、演唱会 }
+      - { zh: 开放式现代办公室，空调低鸣与零星键盘鼠标底声, en: open-plan office with HVAC hum and distant typing, usage: 都市职场短剧 }
+      - { zh: 热闹餐馆/江湖酒馆，碗碟碰撞与邻桌鼎沸人声, en: bustling restaurant / tavern with clatter and chatter, usage: 饭局交锋、武侠客栈 }
+      - { zh: 幽闭钢铁船舱/潜艇内部，低频结构共鸣与管道底噪, en: cramped steel hull / submarine with low resonant hum, usage: 深海科幻、灾难救援 }
+      - { zh: 空旷仓库/废弃厂房，高挑铁皮屋顶混响, en: cavernous warehouse with metallic roof reflections, usage: 动作决战、绑架谈判 }
+      - { zh: 密闭飞机机舱/高铁车厢，持续低频引擎与气流底噪, en: pressurized cabin with steady low turbine / rail hum, usage: 旅途对话、航空盲降 }
+      - { zh: 行驶中的轿车车内，贴耳干声伴随柔和胎噪与雨刷声, en: inside a moving car with muffled road noise and wipers, usage: 双人车内夜谈 }
+      - { zh: 地铁站厅转入封闭车厢，混响由空旷收紧为机械轰鸣, en: subway concourse cutting into enclosed train car rumble, usage: 通勤转场空间对比 }
+      - { zh: 环境从室内转向开阔室外，风声与环境底声变大, en: ambience shifts from indoors to open outdoors, usage: 推门出屋、镜头切外景 }
+  - name_zh: 自然气候与城市持续环境底声
+    name_en: Continuous Ambience Beds
+    tier: core
+    keywords:
+      - { zh: 轻微的空气底噪，持续到结束, en: subtle air room tone throughout, usage: 自然室内对话的通用轻底声 }
+      - { zh: 淅淅沥沥的雨打玻璃窗声, en: gentle rain pattering against window glass, usage: 室内夜谈、温情回忆 }
+      - { zh: 窗外倾盆暴雨、铁皮屋檐砸雨声与远处沉闷雷声, en: heavy downpour on tin roof with distant rolling thunder, usage: 雨夜悬疑高潮 }
+      - { zh: 凛冽暴风雪呼啸声与风卷雪粒拍打声, en: howling blizzard wind and sleet hitting surfaces, usage: 极地求生、冬日孤寂 }
+      - { zh: 室外微风穿过树叶的沙沙声与清脆鸟鸣声, en: gentle breeze through leaves and crisp birdsong, usage: 清晨公园、山林 }
+      - { zh: 空旷山谷山风声与远处乌鸦/老鹰长鸣回响, en: mountain valley wind and distant crow / eagle calls, usage: 古装荒野、边塞肃杀 }
+      - { zh: 夏日午后持续的蝉鸣底噪与树荫微风声, en: summer afternoon cicadas and warm breeze, usage: 青春校园、市井巷弄 }
+      - { zh: 静谧夏夜草丛蟋蟀虫鸣声与远处蛙鸣, en: quiet night crickets and distant frogs, usage: 乡村夜谈、露营庭院 }
+      - { zh: 咖啡馆/集市嘈杂的人群交谈声与餐具轻碰声, en: café / market crowd murmur and clinking dishes, usage: 生活对手戏背景 }
+      - { zh: 海浪拍打船舷礁石声与海鸥远鸣声, en: ocean waves slapping hull and distant seagulls, usage: 海岛度假、渔船冒险 }
+      - { zh: 篝火/壁炉木柴劈啪燃烧声, en: crackling campfire / fireplace logs, usage: 夜谈、温暖木屋 }
+      - { zh: 潺潺山涧溪流声与鹅卵石水花声, en: babbling brook over pebbles, usage: 古风山林、冥想疗愈 }
+      - { zh: 湍急江河奔涌声 / 磅礴瀑布轰鸣声, en: rushing river current / roaring waterfall, usage: 悬崖对决、自然奇观 }
+      - { zh: 繁华都市车流穿梭声与零星汽车鸣笛声, en: city street traffic flow and occasional car horns, usage: 现代街头外景 }
+      - { zh: 潮湿后巷滴水声与远处隐约警笛声, en: wet alley water drips and faint distant police siren, usage: 黑色犯罪电影经典底声 }
+      - { zh: 候机楼/火车站广播回声与拉杆箱滚轮滑行声, en: terminal PA echoes and rolling suitcase wheels, usage: 离别重逢场景 }
+      - { zh: 医院走廊监护仪规律滴答声与急促脚步声, en: hospital ICU monitor beeps and hurried footsteps, usage: 急救室外等待 }
+      - { zh: 校园操场远处欢呼哨声与上下课铃声, en: "schoolyard distant cheering, whistle and bell", usage: 青春校园题材 }
+      - { zh: 工厂车间/锻造炉低沉机器轰鸣与蒸汽喷吐声, en: industrial workshop machinery hum and steam hisses, usage: 工业年代剧、铁匠铺 }
+      - { zh: 科研站服务器机柜低鸣与微弱电子遥测脉冲声, en: server rack cooling hum and subtle telemetry pulses, usage: 硬核科幻、控制中心 }
+      - { zh: 港口码头低沉轮船汽笛声与铁链晃动声, en: harbor foghorn and clanking mooring chains, usage: 走私悬疑、远航码头 }
+      - { zh: 古战场远处低沉战鼓、猎猎旌旗风声与战马嘶鸣, en: "distant war drums, snapping banners and horse whinnies", usage: 历史战争、古装权谋 }
+      - { zh: 深夜老宅木梁轻微嘎吱声与老挂钟慢速滴答声, en: old wooden beam creaks and slow pendulum clock ticks, usage: 中式悬疑、寂静深夜 }
+      - { zh: 森林火场烈焰呼啸声与燃烧木梁断裂声, en: roaring fire and snapping burning beams, usage: 火场救援高潮 }
+      - { zh: 水下憋闷低通滤波水流声与气泡上浮咕噜声, en: submerged underwater low-pass rumble and rising bubbles, usage: 落水救援、主观水下听觉 }
+      - { zh: 耳鸣高频尖锐长音后环境声瞬间抽空静音, en: sharp tinnitus ring as ambient sound drops to dead silence, usage: 爆炸冲击或震惊主观声场 }
+  - name_zh: 传输通道、隔挡与立体声运动滤波
+    name_en: Channel, Occlusion & Spatial Panning Filters
+    tier: specialized
+    keywords:
+      - { zh: 透过电话听筒传来，带窄带电子微失真, en: heard through a phone receiver with slight bandpass distortion, usage: 电话对谈、报警通话 }
+      - { zh: 手机免提外放声，带轻微扬声器单薄共鸣, en: smartphone speakerphone playback on table, usage: 桌上免提公放对话 }
+      - { zh: 无线电对讲机传声，伴随轻微电流杂音与按键音, en: over walkie-talkie radio with faint static and squelch, usage: 塔台调度、战术救援 }
+      - { zh: 受损通讯频道断断续续的信号碎裂与白噪干扰, en: breaking radio transmission with static bursts, usage: 失联求救信号、太空断联 }
+      - { zh: 老式收音机/黑胶唱机温暖沙沙底噪与窄频滤波, en: vintage AM radio / vinyl crackle warm filter, usage: 年代怀旧、店内背景声源 }
+      - { zh: 隔着厚重房门传来的画外闷响，带有明显隔挡感, en: muffled off-screen voice through a closed wooden door, usage: 门外敲门对峙 }
+      - { zh: 隔着玻璃窗/车窗传来的微弱闷声, en: muted voice heard through closed window glass, usage: 窗外呼喊、探监隔窗 }
+      - { zh: 隔壁房间穿墙传来的模糊争吵闷响, en: muffled argument bleeding through an adjacent wall, usage: 悬疑偷听、老旧公寓 }
+      - { zh: 老旧广播大喇叭/电视扬声器外放声，带空间回响, en: echoing PA loudspeaker / TV speaker playback, usage: 社区广播、商场通知 }
+      - { zh: 宇航服头盔/防毒面具内部沉闷呼吸共鸣, en: muffled resonance inside space helmet / mask, usage: 太空行走、生化险境主观音 }
+      - { zh: 水下闷响骤然破水而出转为清晰开阔空气声, en: muffled underwater sound snapping into crisp open air, usage: 入水出水声场切换 }
+      - { zh: 极近景双耳贴耳（ASMR近讲效应），气声触感清晰, en: ultra-close binaural proximity-effect whisper, usage: 微距香氛广告、悬疑贴耳 }
+      - { zh: 位于声场居中前置，清晰突出不带场景混响, en: centered dry upfront in the mix without room reverb, usage: 画外旁白标准声像 }
+      - { zh: 位于声场左前方 / 右后方，呈现立体声方位感, en: positioned front-left / rear-right in stereo field, usage: 多角色空间站位区分 }
+      - { zh: 由远及近快步走来 / 声音随距离拉远逐渐减弱, en: approaching briskly from afar / fading with distance, usage: 人物进出场动态距离 }
+      - { zh: 从左耳向右侧高速呼啸掠过（立体声横移）, en: whooshing swiftly from left to right across stereo field, usage: 赛车掠过、箭矢破空 }
+      - { zh: 走廊尽头远处传来的空旷呼喊回声, en: distant call echoing from far down a corridor, usage: 迷宫寻人、医院呼救 }
+      - { zh: 脑海回忆闪回柔化混响（尾音带朦胧回声）, en: flashback memory voice with soft dreamy reverb tail, usage: 往事台词闪回 }
+      - { zh: 贴近麦克风干声录制，保留细腻唇齿与呼吸细节, en: close-miked studio voice preserving subtle breath detail, usage: 精品有声剧与播客 }

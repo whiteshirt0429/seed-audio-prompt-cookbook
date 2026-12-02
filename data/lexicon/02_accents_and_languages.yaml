@@ -1,0 +1,87 @@
+id: accents_and_languages
+title_zh: 方言口音、30语种与音色克隆
+title_en: Dialects, Accents, 30 Target Languages & Voice Cloning
+placement: 口音与 @音频1~@音频6 放在角色首次出场括号内；视频翻译目标语种传入 target_language 参数。
+writing_tip: 创作方言对白时，除在角色括号内写明地域口音外，引号内的台词文本也建议同步使用地道方言词汇与句尾语气词（如成都话“咯、嘛、噻”，东北话“咋整”），避免只标口音却写书面普通话。
+groups:
+  - name_zh: 中文地域口音与方言
+    name_en: Chinese Regional Accents & Dialects
+    tier: core
+    keywords:
+      - { zh: 标准普通话 / 无明显口音, en: standard Mandarin, usage: 默认清晰基线 }
+      - { zh: 北方口音, en: Northern Mandarin accent, usage: 自然生活化北方儿化韵 }
+      - { zh: 京味口音 / 北京腔, en: Beijing accent, usage: 儿化音松弛、胡同生活剧与相声感 }
+      - { zh: 东北口音, en: Northeastern Mandarin accent, usage: 爽利幽默、重音鲜明，适合喜剧短剧 }
+      - { zh: 四川话 / 成都话口音, en: Sichuan / Chengdu dialect, usage: 配合“咋个、巴适、咯、噻”还原度高 }
+      - { zh: 重庆方言口音, en: Chongqing dialect, usage: 语速硬朗爽快、江湖气对手戏 }
+      - { zh: 台湾口音 / 台湾腔, en: Taiwanese Mandarin accent, usage: 尾音轻柔平缓、偶像剧与生活播客 }
+      - { zh: 广东普通话（广普） / 粤语, en: Cantonese-accented Mandarin / Cantonese, usage: 港风商战、茶餐厅市井戏 }
+      - { zh: 南方口音 / 江浙沪普通话, en: Southern / Wu-region Mandarin accent, usage: 平翘舌轻柔、细腻生活感 }
+      - { zh: 上海弄堂口音, en: Shanghainese-inflected accent, usage: 海派年代剧、精致都市小品 }
+      - { zh: 闽南口音 / 福建普通话, en: Hokkien / Minnan-accented Mandarin, usage: 沿海市井与家庭轻喜剧 }
+      - { zh: 陕西口音 / 西北口音, en: Shaanxi / Northwestern accent, usage: 厚重粗犷、黄土年代剧与武侠客栈 }
+      - { zh: 山东口音, en: Shandong Mandarin accent, usage: 敦厚朴实、年代正剧 }
+      - { zh: 湖南口音（塑普）, en: Hunan-accented Mandarin, usage: 鲜活市井烟火气、娱乐综艺感 }
+      - { zh: 河南口音, en: Henan Central Plains accent, usage: 乡土生活剧、幽默小人物 }
+      - { zh: 天津卫口音, en: Tianjin accent, usage: 自带包袱节奏感、市井调侃 }
+  - name_zh: 英语与海外地区口音
+    name_en: English & International Accents
+    tier: core
+    keywords:
+      - { zh: 标准美式口音, en: General American English accent, usage: 海外商业广告、科技播客主力 }
+      - { zh: 英式标准口音（RP）, en: British Received Pronunciation, usage: 古典悬疑、奇幻贵族、冷面幽默 }
+      - { zh: 伦敦市井口音, en: London / Cockney-inflected British accent, usage: 街头犯罪片、硬汉帮派戏 }
+      - { zh: 苏格兰口音, en: Scottish English accent, usage: 渔村长者、奇幻老船长（辨识度极高） }
+      - { zh: 爱尔兰口音, en: Irish English accent, usage: 叙事民谣感、温情酒馆故事 }
+      - { zh: 美式南方口音, en: Southern US drawl, usage: 乡村公路片、牛仔西部风 }
+      - { zh: 纽约街头口音, en: New York urban accent, usage: 快节奏律政、警匪侦探剧 }
+      - { zh: 澳大利亚口音, en: Australian English accent, usage: 户外旅行Vlog、轻松对话 }
+      - { zh: 印度英语口音, en: Indian English accent, usage: 跨国科技职场、孟买街头场景 }
+      - { zh: 墨西哥西班牙语口音, en: Mexican Spanish (es-MX), usage: 拉美短剧出海主力口音 }
+      - { zh: 欧洲西班牙语口音, en: Castilian Spanish (es-ES), usage: 西班牙本土译制 }
+      - { zh: 巴西葡萄牙语口音, en: Brazilian Portuguese (pt-BR), usage: 南美短剧出海高频语种 }
+  - name_zh: 多模态参考音色锁定语法
+    name_en: Reference Voice Cloning Syntax
+    tier: core
+    keywords:
+      - { zh: "@音频1 ~ @音频6（即梦/剪映端）", en: "@Audio1 .. @Audio6", usage: 在角色括号内直接绑定第 1~6 段参考音频 }
+      - { zh: "voiced by reference clip 1..6（API端）", en: "keep voice and accent exactly as in clip N", usage: API 按 reference_audios 数组顺序一对一绑定 }
+      - { zh: 严格保持参考音频声纹，仅调整当句情绪, en: preserve reference timbre strictly while adapting emotion, usage: 防止跨集声线漂移 }
+      - { zh: 基于参考音频1，音色略微年轻化, en: based on reference clip 1 with slightly younger brightness, usage: 角色青年/老年时期微调 }
+      - { zh: 禁止两个角色共用同一把声音, en: "strictly distinct timbre per speaker, no voice sharing", usage: 双人克隆防串音加固指令 }
+      - { zh: 参考图片设定场景声学氛围, en: score the scene shown in reference_image, usage: 原画/分镜图生声景（不可与参考音频同传） }
+  - name_zh: 视频翻配 30 种目标语种代码逐一对照
+    name_en: 30 Supported Video Translation Target Languages
+    tier: specialized
+    note: 源视频语音目前限中文（zh）或英文（en）；输出覆盖以下全部 30 个语种代码。
+    keywords:
+      - { zh: 中文（普通话）, en: "zh — Chinese", usage: 双向源语言与目标语言 }
+      - { zh: 英语, en: "en — English", usage: 双向源语言与北美/全球出海主力 }
+      - { zh: 日语, en: "ja — Japanese", usage: 日本漫剧与品牌广告译制 }
+      - { zh: 韩语, en: "ko — Korean", usage: 韩国高情感张力短剧翻配 }
+      - { zh: 西班牙语（墨西哥/拉美）, en: "es-MX — Mexican Spanish", usage: 拉美及北美西语区短剧大盘 }
+      - { zh: 西班牙语（西班牙）, en: "es-ES — European Spanish", usage: 欧洲西语市场译制 }
+      - { zh: 葡萄牙语（巴西）, en: "pt-BR — Brazilian Portuguese", usage: 南美第一大出海市场 }
+      - { zh: 葡萄牙语（葡萄牙）, en: "pt-PT — European Portuguese", usage: 欧洲葡语区本地化 }
+      - { zh: 德语, en: "de — German", usage: 德奥瑞高客单价电商与科普出海 }
+      - { zh: 法语, en: "fr — French", usage: 法国、加拿大魁北克及法语非洲市场 }
+      - { zh: 意大利语, en: "it — Italian", usage: 欧洲时尚与剧情短片本地化 }
+      - { zh: 俄语, en: "ru — Russian", usage: 俄语区短剧与游戏宣发 }
+      - { zh: 阿拉伯语, en: "ar — Arabic", usage: 中东高ARPU短剧与电商出海 }
+      - { zh: 泰语, en: "th — Thai", usage: 东南亚短剧核心爆发市场 }
+      - { zh: 印尼语, en: "id — Indonesian", usage: 东南亚最大人口市场本地化 }
+      - { zh: 越南语, en: "vi — Vietnamese", usage: 越南短剧与带货视频翻配 }
+      - { zh: 马来语, en: "ms — Malay", usage: 马来西亚与文莱本地化 }
+      - { zh: 菲律宾语（他加禄语）, en: "fil — Filipino", usage: 菲律宾短剧与社媒视频译制 }
+      - { zh: 印地语, en: "hi — Hindi", usage: 印度大众市场本地化 }
+      - { zh: 土耳其语, en: "tr — Turkish", usage: 土耳其影视短剧高频语种 }
+      - { zh: 荷兰语, en: "nl — Dutch", usage: 荷比卢市场译制 }
+      - { zh: 波兰语, en: "pl — Polish", usage: 中东欧核心市场 }
+      - { zh: 瑞典语, en: "sv — Swedish", usage: 北欧市场本地化 }
+      - { zh: 丹麦语, en: "da — Danish", usage: 北欧丹麦市场 }
+      - { zh: 挪威语, en: "no — Norwegian", usage: 北欧挪威市场 }
+      - { zh: 芬兰语, en: "fi — Finnish", usage: 北欧芬兰市场 }
+      - { zh: 捷克语, en: "cs — Czech", usage: 中欧捷克市场 }
+      - { zh: 匈牙利语, en: "hu — Hungarian", usage: 中欧匈牙利市场 }
+      - { zh: 希腊语, en: "el — Greek", usage: 南欧希腊市场 }
+      - { zh: 罗马尼亚语, en: "ro — Romanian", usage: 东欧罗马尼亚市场 }
