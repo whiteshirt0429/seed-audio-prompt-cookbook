@@ -20,6 +20,7 @@
 - [🧰 安装 AI Agent Skill（Codex / Claude Code / Cursor）](#-安装-ai-agent-skillcodex--claude-code--cursor)
 - [🛠️ 提示词自检与常见误区](#️-提示词自检与常见误区)
 - [🤝 仓库维护说明](#-仓库维护说明)
+- [💬 交流群与联系作者](#-交流群与联系作者)
 
 ---
 
@@ -96,3 +97,16 @@ python3 scripts/lint_prompt.py your_prompt.txt --mode TV2A --duration 20
 - **改词条 / 加配方 / 后续补充模板**：直接编辑 `data/lexicon/*.yaml`、`data/presets.yaml`、`data/rules.yaml` 或 `data/templates/*.yaml`。
 - **一键重编文档与 Skill**：运行 `python3 scripts/build.py`（自动同步生成 `README.md`、`i18n/README_en.md`、`docs/` 与 `skills/`）。
 - **一致性与格式检查**：运行 `python3 scripts/validate_repo.py` 与 `python3 scripts/lint_prompt.py --self-test`。
+
+---
+
+## 💬 交流群与联系作者
+
+欢迎加入 **Seed Audio 非官方交流群**，交流使用体验、提示词写法与改进建议，也可以添加作者微信。
+
+| Seed Audio 交流群 2（非官方） | 作者微信 |
+| :---: | :---: |
+| <img src="./assets/wechat-group-qr.jpg" alt="Seed Audio 非官方交流群二维码" width="280"> | <img src="./assets/wechat-qr.jpg" alt="作者微信二维码" width="280"> |
+| [查看群二维码原图](./assets/wechat-group-qr.jpg) | [查看作者二维码原图](./assets/wechat-qr.jpg) |
+
+群二维码有效期：**2026 年 12 月 10 日前**。若二维码失效，可添加作者微信咨询入群。

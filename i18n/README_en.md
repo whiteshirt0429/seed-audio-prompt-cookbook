@@ -25,3 +25,14 @@ python3 scripts/lint_prompt.py prompt.txt --mode TV2A --duration 20
 # Rebuild all Markdown docs and Skill files from data/
 python3 scripts/build.py && python3 scripts/validate_repo.py
 ```
+
+## Community & Contact
+
+Join the **unofficial Seed Audio WeChat community** to discuss usage, prompt writing, and suggestions for this cookbook, or connect with the author directly.
+
+| Seed Audio Group 2 (Unofficial) | Author's WeChat |
+| :---: | :---: |
+| <img src="../assets/wechat-group-qr.jpg" alt="Unofficial Seed Audio WeChat group QR code" width="280"> | <img src="../assets/wechat-qr.jpg" alt="Author's WeChat QR code" width="280"> |
+| [View the full-size group QR code](../assets/wechat-group-qr.jpg) | [View the full-size author QR code](../assets/wechat-qr.jpg) |
+
+The group QR code is valid **before December 10, 2026**. If it expires, contact the author on WeChat to ask about joining.
